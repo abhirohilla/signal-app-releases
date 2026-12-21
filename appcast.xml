@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SignalApp</title>
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Mon, 21 Dec 2026 12:16:00 -0500</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/abhirohilla/signal-app-releases/releases/download/v1.0.2/SignalApp-1.0.2.zip"
+        sparkle:edSignature="JkLjUhxmMhaeeVHC8THywqViPJ/5UXvOgPKifc5VGeulK7omfjaizHoKK5/HT8ActPzGgJ3xPgy+NeoI35K5Cw=="
+        length="2031085"
+        type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
