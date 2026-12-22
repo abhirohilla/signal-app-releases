@@ -3,15 +3,15 @@
   <channel>
     <title>SignalApp</title>
     <item>
-      <title>Version 1.0.4</title>
-      <pubDate>Tue, 22 Dec 2026 11:06:52 -0500</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Version 1.0.5</title>
+      <pubDate>Tue, 22 Dec 2026 11:38:16 -0500</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/abhirohilla/signal-app-releases/releases/download/v1.0.4/SignalApp-1.0.4.zip"
-        sparkle:edSignature="c5VjLB9Ty5YEo7jI1PzE9KbOio1Yk44uAGBMjrLt+cyq95PogUBAVGo7Ky6wJYAbcN9OolaZdvmXrEJHiJ4XAg=="
-        length="2374764"
+        url="https://github.com/abhirohilla/signal-app-releases/releases/download/v1.0.5/SignalApp-1.0.5.zip"
+        sparkle:edSignature="fqbOzn3nfftaV380r+bJN75JNRvKao73/92JuLpCj9y/V7seGfd+4ctGJiu7fSiA+nkDxcox5NV0Z4ChIMCuBg=="
+        length="2426831"
         type="application/octet-stream"/>
     </item>
   </channel>
